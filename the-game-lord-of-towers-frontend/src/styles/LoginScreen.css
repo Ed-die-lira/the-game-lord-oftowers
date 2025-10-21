@@ -1,0 +1,97 @@
+/* src/styles/LoginScreen.css */
+.login-container {
+    /* Define a altura para ocupar a tela inteira */
+    height: 100vh;
+    width: 100vw;
+
+    /* Define a imagem de fundo */
+    background-image: url('/assets/background-login.png');
+    background-size: cover;
+    /* Faz a imagem cobrir todo o espaço */
+    background-position: center;
+    /* Centraliza a imagem */
+    background-repeat: no-repeat;
+
+    /* Usa Flexbox para centralizar o conteúdo (o botão) */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* Adiciona um leve escurecimento para o botão se destacar */
+    background-color: rgba(0, 0, 0, 0.3);
+    background-blend-mode: darken;
+}
+
+/* Estilo customizado para o botão do DApp Kit (opcional, mas recomendado) */
+.login-container>div>button {
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 10px;
+    border: 2px solid rgb(14, 231, 122);
+    background-color: rgba(0, 0, 0, 0.6);
+    color: rgb(24, 231, 52);
+    transition: all 0.2s ease-in-out;
+}
+
+.login-container>div>button:hover {
+    transform: scale(1.05);
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.portal-button {
+    /* Base button styling */
+    background: radial-gradient(circle, rgba(0, 255, 255, 0.8), rgba(0, 128, 255, 0.4));
+    border: 3px solid #00ccff;
+    border-radius: 50%;
+    /* Circular shape for portal effect */
+    padding: 5px 3px;
+    color: #01f149;
+    font-family: 'Arial', sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    text-shadow: 0 0 5px #00ccff;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    width: 125px;
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    /* Glowing animation */
+    animation: glow 1.5s ease-in-out infinite alternate;
+    box-shadow: 0 0 10px #00ccff, 0 0 20px #00ccff, 0 0 30px #00ccff;
+}
+
+/* Glow animation keyframes */
+@keyframes glow {
+    from {
+        box-shadow: 0 0 10px #00ccff, 0 0 20px #00ccff, 0 0 30px #00ccff;
+    }
+
+    to {
+        box-shadow: 0 0 20px #00ccff, 0 0 30px #00ccff, 0 0 40px #00ccff;
+    }
+}
+
+/* Hover effect */
+.portal-button:hover {
+    background: radial-gradient(circle, rgba(0, 255, 255, 1), rgba(0, 128, 255, 0.6));
+    transform: scale(1.05);
+    transition: transform 0.2s ease;
+}
+
+/* Disabled state */
+.portal-button:disabled {
+    background: radial-gradient(circle, rgba(100, 100, 100, 0.8), rgba(50, 50, 50, 0.4));
+    border: 3px solid #666666;
+    color: #10f5a9;
+    text-shadow: none;
+    cursor: not-allowed;
+    animation: none;
+    box-shadow: none;
+}
